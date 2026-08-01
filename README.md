@@ -1,12 +1,12 @@
 # Hi, I'm Dominic Afoakwah 👋
 
-Computer Science student at Brunel University (A+ average, entering Year 2) with production AI experience from Hitachi Solutions.
+Computer Science student at Brunel University (A+ average, Year 2) with AI and data experience from Hitachi Solutions.
 
 ## What I build
 - 🤖 Autonomous robotics systems in Java
 - 🧠 Machine learning models (87% accuracy on customer churn prediction)
 - 🎬 Large-scale recommendation engines (2M+ movie dataset)
-- 🏢 Enterprise AI tools (deployed chatbot on Microsoft Azure at Hitachi Solutions)
+- 🏢 Enterprise AI tools (built and demoed an AI chatbot on Microsoft Azure at Hitachi Solutions)
 
 ## Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -17,8 +17,8 @@ Computer Science student at Brunel University (A+ average, entering Year 2) with
 
 ## Currently
 - 📚 Entering Year 2 at Brunel University London
-- 🔨 Building new projects in AI and software engineering
-- 👀 Open to internships and junior SWE or AI roles in London
+- 🔨 Building a multi-broker trading app (Flutter) for retail traders
+- 👀 Open to internships, placements and junior SWE or AI roles in London
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/dominic-afoakwah)
